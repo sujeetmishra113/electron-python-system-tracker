@@ -11,6 +11,6 @@
     "keypress": "^0.2.1",
     "screenshot": "^0.1.0",
     "screenshot-desktop": "^1.7.0",
-    "uuid": "^3.3.2"
+    "uuid": "^14.0.0"
   }
 }
